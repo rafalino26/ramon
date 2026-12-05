@@ -836,9 +836,9 @@ test("two participants capture and edit together with automatic sync", async ({
       await a.locator(".editor-preview-column .preview-stage").screenshot({ path: info.outputPath("full-together-editor.png"), scale: "css" });
     }
     await a.getByRole("button", { name: "Frame", exact: true }).click();
-    await a.getByRole("button", { name: "Lavender Christmas decorated frame", exact: true }).click();
+    await a.getByRole("button", { name: "Stitch Merry Lights decorated frame", exact: true }).click();
     await expect(b.locator("[data-sticker-id^='frame-kit-']")).toHaveCount(6);
-    await expect(b.locator("[data-sticker-id^='frame-kit-'] img").first()).toHaveAttribute("src", "/stickers/christmas/tree.svg");
+    await expect(b.locator("[data-sticker-id^='frame-kit-'] img").first()).toHaveAttribute("src", "/stickers/christmas/stitch-festive.webp");
     await expect(b.locator("[data-sticker-id]")).toHaveCount(8);
     await b.getByRole("button", { name: "Frame", exact: true }).click();
     await b.getByRole("button", { name: "Stitch & Angel decorated frame", exact: true }).click();

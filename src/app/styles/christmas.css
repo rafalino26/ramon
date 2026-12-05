@@ -37,3 +37,50 @@
 @media (max-width: 480px) { .christmas-ribbon-detail { display: none; } }
 @media (prefers-reduced-motion: reduce) { .christmas-snow { display: none; } }
 @media print { .christmas-ribbon, .christmas-snow { display: none; } }
+
+/* Site decorations stay outside the photostrip/export surface. */
+.christmas-season .brand { position: relative; }
+.christmas-season .brand::after {
+ content: ""; position: absolute; width: 49px; height: 47px; top: -23px; left: -10px;
+ background: url('/stickers/christmas/red-santa-hat.svg') center/contain no-repeat;
+ transform-origin: 60% 90%; animation: christmas-hat 5s ease-in-out infinite; pointer-events: none;
+}
+.christmas-ribbon { position: relative; padding-top: 30px; flex-wrap: wrap; gap: 8px; }
+.christmas-lights { position: absolute; inset: 0 0 auto; height: 24px; display: flex; justify-content: space-around; pointer-events: none; overflow: hidden; border-top: 2px solid #a9bba5; }
+.christmas-lights i { width: 9px; height: 15px; background: var(--bulb); border-radius: 3px 3px 8px 8px; box-shadow: 0 2px 9px var(--bulb); margin-top: 4px; animation: christmas-glow 2.8s var(--twinkle-delay) ease-in-out infinite alternate; }
+.christmas-lights i:nth-child(even) { margin-top: 7px; }
+.christmas-scene { position: relative; max-width: 1100px; margin: 0 auto; height: 110px; display: flex; align-items: center; justify-content: center; pointer-events: none; }
+.christmas-scene-copy { text-align: center; padding: 0 115px; }
+.christmas-scene-copy > span { font-size: 9px; letter-spacing: .16em; color: #9872b4; }
+.christmas-scene-copy p { font-size: clamp(14px, 2.5vw, 21px); font-family: var(--font-coiny), sans-serif; color: #8763a2; }
+.christmas-hanging { position: absolute; left: 18px; top: 0; display: flex; gap: 25px; }
+.christmas-hanging img { object-fit: contain; padding-top: 18px; background: linear-gradient(#bea2d4,#bea2d4) top center/1px 21px no-repeat; transform-origin: top center; animation: christmas-sway 4s ease-in-out infinite alternate; }
+.christmas-hanging img:nth-child(2) { animation-delay: -2s; }
+.christmas-scene-tree { position: absolute; right: 30px; bottom: 0; }
+.christmas-scene-gift { position: absolute; right: 2px; bottom: 0; }
+.christmas-flight { position: fixed; top: 145px; left: 0; width: 220px; z-index: 36; pointer-events: none; animation: christmas-fly 36s linear infinite; }
+.christmas-flight img { width: 100%; height: auto; }
+.christmas-still .christmas-flight { display: none; }
+.christmas-still .christmas-snow span, .christmas-still .christmas-lights i, .christmas-still .christmas-hanging img, .christmas-still .brand::after { animation-play-state: paused; }
+@keyframes christmas-hat { 0%,70%,100% { transform: rotate(-13deg); } 78% { transform: rotate(-4deg); } 86% { transform: rotate(-17deg); } }
+@keyframes christmas-glow { from { opacity: .55; } to { opacity: 1; box-shadow: 0 2px 13px var(--bulb); } }
+@keyframes christmas-sway { from { transform: rotate(-7deg); } to { transform: rotate(7deg); } }
+@keyframes christmas-fly { 0% { transform: translate(-250px,15px) rotate(-3deg); } 30% { transform: translate(calc(100vw + 250px),-45px) rotate(-3deg); } 100% { transform: translate(calc(100vw + 250px),-45px); } }
+@media (max-width: 600px) {
+ .christmas-snow span:nth-child(n+41) { display: none; }
+ .christmas-ribbon { font-size: 11px; gap: 7px; padding-inline: 10px; }
+ .christmas-ribbon > img { width: 22px; height: 22px; }
+ .christmas-ribbon button { padding-inline: 8px; }
+ .christmas-hanging { gap: 6px; left: 4px; }
+ .christmas-hanging img { width: 26px; }
+ .christmas-scene { height: 96px; }
+ .christmas-scene-copy { padding-inline: 70px; }
+ .christmas-scene-tree { width: 62px; height: 80px; right: 16px; }
+ .christmas-scene-gift { width: 36px; height: 36px; }
+ .christmas-flight { width: 155px; top: 175px; }
+}
+@media (prefers-reduced-motion: reduce) {
+ .christmas-flight { display: none; }
+ .christmas-season .brand::after, .christmas-lights i, .christmas-hanging img { animation: none; }
+}
+@media print { .christmas-scene, .christmas-flight, .christmas-season .brand::after { display: none; } }

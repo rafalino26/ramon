@@ -12,8 +12,12 @@ export default function StickerCredits() {
       <h1>Sticker credits.</h1>
       <p>A thank-you to the collections behind our little finishing touches.</p>
       <section>
+        <h2>Stitch Merry Lights</h2>
+        <p>Community Christmas character artwork from <a href="https://pngtemplates.com/stitch-with-christmas-lights-png-transparent-background/383624">PNGTemplates</a>, used unchanged. Stitch belongs to Disney; this is not an official release or endorsement. Source details are retained in the local source list.</p>
+      </section>
+      <section>
         <h2>Christmas little extras</h2>
-        <p>10 original SVG illustrations created for Ramon: trees, snowmen, gifts, candy canes, and other festive finishing touches.</p>
+        <p>Original SVG illustrations and colour variants created for Ramon: trees, Santa, reindeer, gifts, lights, and other festive finishing touches.</p>
       </section>
       <section>
         <h2>Nailong</h2>

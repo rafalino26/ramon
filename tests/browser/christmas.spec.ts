@@ -1,12 +1,19 @@
 import { expect, test } from "@playwright/test";
 import { readFile } from "node:fs/promises";
 
-test("Christmas atmosphere is optional, respects reduced motion and expires", async ({ page }) => {
+test("Christmas atmosphere is optional, respects reduced motion and expires", async ({ page }, info) => {
   await page.clock.setFixedTime(new Date("2026-12-10T12:00:00+07:00"));
   await page.emulateMedia({ reducedMotion: "no-preference" });
   await page.goto("/");
   await expect(page.getByLabel("Christmas season", { exact: true })).toBeVisible();
-  await expect(page.locator(".christmas-snow span")).toHaveCount(18);
+  await expect(page.locator(".christmas-snow span")).toHaveCount(60);
+  await expect(page.locator(".christmas-lights i")).toHaveCount(20);
+  await expect(page.locator(".christmas-flight")).toHaveCount(1);
+  await page.getByRole("button", { name: "Animation on", exact: true }).click();
+  await expect(page.locator(".christmas-flight")).toBeHidden();
+  expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(page.viewportSize()!.width);
+  await page.screenshot({ path: info.outputPath("christmas-home.png") });
+  await page.getByRole("button", { name: "Animation off", exact: true }).click();
   await page.getByRole("button", { name: /Snow on/ }).click();
   await expect(page.locator(".christmas-snow")).toHaveCount(0);
   await page.reload();
@@ -35,16 +42,16 @@ test("Christmas frames and individual stickers work on mobile and reach the expo
   await page.locator("[data-upload-slot]").first().getByRole("button").click();
   await (await chooser).setFiles({ name: "photo.svg", mimeType: "image/svg+xml", buffer: Buffer.from('<svg xmlns="http://www.w3.org/2000/svg" width="600" height="800"><path fill="#cbb3e4" d="M0 0h600v800H0z"/></svg>') });
   await page.getByRole("button", { name: "Make it yours", exact: true }).click();
-  for (const name of ["Lavender Christmas", "Snowy Wishes", "Gingerbread Hugs", "Merry Little Christmas", "Nailong Christmas", "Stitch Christmas"]) {
+  for (const name of ["Classic Christmas", "Santa's Workshop", "Evergreen & Gold", "Stitch Merry Lights", "Lavender Christmas", "Snowy Wishes", "Gingerbread Hugs", "Merry Little Christmas", "Nailong Christmas", "Stitch Christmas"]) {
     const frame = page.getByRole("button", { name: `${name} decorated frame`, exact: true });
     await frame.click();
     await expect(frame).toHaveAttribute("aria-pressed", "true");
     await expect(page.locator("[data-sticker-id]")).toHaveCount(6);
   }
-  await page.getByRole("button", { name: "Lavender Christmas decorated frame", exact: true }).click();
+  await page.getByRole("button", { name: "Stitch Merry Lights decorated frame", exact: true }).click();
   await page.getByRole("button", { name: "Stickers", exact: true }).click();
   await page.getByRole("button", { name: "Christmas", exact: true }).click();
-  await expect(page.locator(".sticker-catalog button")).toHaveCount(10);
+  await expect(page.locator(".sticker-catalog button")).toHaveCount(24);
   await page.getByRole("button", { name: "Add Christmas gingerbread", exact: true }).click();
   await expect(page.locator("[data-sticker-id]")).toHaveCount(7);
   await page.getByRole("button", { name: "Download options", exact: true }).click();

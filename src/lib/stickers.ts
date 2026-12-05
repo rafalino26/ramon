@@ -60,6 +60,11 @@ const cuteNames = [
   "mushroom",
 ];
 export const stickerCatalog: readonly StickerAsset[] = [
+  ...["classic-tree", "red-santa-hat", "red-gift", "green-gift", "gold-bauble", "classic-wreath", "red-stocking", "red-candy-cane", "santa", "lights", "holly", "reindeer", "santa-sleigh"].map(name => ({
+    id: `christmas-${name}`, name: `Christmas ${name.replaceAll("-", " ")}`,
+    src: `/stickers/christmas/${name}.svg`, category: "Christmas" as const,
+  })),
+  { id: "christmas-stitch-festive", name: "Christmas Stitch lights", src: "/stickers/christmas/stitch-festive.webp", category: "Christmas" },
   ...["tree", "snowman", "santa-hat", "gift", "candy-cane", "gingerbread", "bauble", "snowflake", "wreath", "stocking"].map(name => ({
     id: `christmas-${name}`,
     name: `Christmas ${name.replaceAll("-", " ")}`,

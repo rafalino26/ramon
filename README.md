@@ -4,13 +4,13 @@ Photobooth berbasis browser dengan Next.js 15, React 19, TypeScript, dan Tailwin
 
 UI lavender dengan layout yang menyesuaikan perangkat: kamera portrait di HP, area kerja berdampingan di tablet/desktop, serta kontrol warna native. Rincian ada di [catatan desain UI](docs/UI-REDESIGN.md).
 
-Editor menyediakan 25 layout, 8 gaya bingkai, 24 pilihan warna dan warna bebas, 7 pilihan pola termasuk polos, 12 filter dengan penyesuaian foto, caption, serta 70 stiker lokal (Nailong, Stitch/Angel, Twemoji, dan ilustrasi Natal). Stiker bisa digeser, diputar, dibalik, diubah ukurannya, diduplikasi, diatur urutan layer-nya, atau diunggah sendiri. Lihat [catatan kustomisasi](docs/CUSTOMIZATION.md); kredit tersedia di halaman `/sticker-credits`.
+Editor menyediakan 25 layout, 8 gaya bingkai, 24 pilihan warna dan warna bebas, 7 pilihan pola termasuk polos, 12 filter dengan penyesuaian foto, caption, serta 84 stiker lokal (Nailong, Stitch/Angel, Twemoji, dan ilustrasi Natal). Stiker bisa digeser, diputar, dibalik, diubah ukurannya, diduplikasi, diatur urutan layer-nya, atau diunggah sendiri. Lihat [catatan kustomisasi](docs/CUSTOMIZATION.md); kredit tersedia di halaman `/sticker-credits`.
 
 ## Nuansa Natal
 
-Banner dan salju aktif dari 1 Desember 2026 sampai 5 Januari 2027, berdasarkan waktu Jakarta. Untuk mematikannya lebih awal, ubah `christmasSeason.enabled` menjadi `false` di `src/lib/seasonal.ts`, lalu deploy. Jadwal diperiksa di browser, sehingga berakhir otomatis tanpa build baru. Salju bisa dimatikan pengguna, mengikuti reduced motion, dan tidak tampil di area kamera/editor.
+Banner dan salju aktif dari 1 Desember 2026 sampai 5 Januari 2027, berdasarkan waktu Jakarta. Untuk mematikannya lebih awal, ubah `christmasSeason.enabled` menjadi `false` di `src/lib/seasonal.ts`, lalu deploy. Jadwal diperiksa di browser, sehingga berakhir otomatis tanpa build baru. Salju lebih ramai (60 partikel desktop, 40 mobile), bisa dimatikan pengguna, mengikuti reduced motion, dan tidak tampil di area kamera/editor. Topi logo, lampu, ornamen gantung, dan Santa melintas memberi suasana Natal; tombol Animation menjeda gerakan dan menyimpan preferensinya.
 
-Enam frame Natal dan sepuluh stiker SVG tersedia di editor biasa maupun Together, memakai alur sinkronisasi dan ekspor yang sama. Koleksi ini tetap tersedia setelah dekorasi situs berakhir agar draft dan room lama tetap bisa dibuka dan diedit.
+Sepuluh frame Natal dan 24 stiker Natal tersedia di editor biasa maupun Together, memakai alur sinkronisasi dan ekspor yang sama. Koleksi ini tetap tersedia setelah dekorasi situs berakhir agar draft dan room lama tetap bisa dibuka dan diedit.
 
 ## Menjalankan
 

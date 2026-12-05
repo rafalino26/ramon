@@ -12,6 +12,26 @@ interface DecoratedFrame {
 
 export const decoratedFrames: readonly DecoratedFrame[] = [
   {
+    id: "classic-christmas", name: "Classic Christmas",
+    color: "#fff7e8", accent: "#c28c3b", pattern: "stars",
+    assets: ["christmas-classic-tree", "christmas-lights", "christmas-red-santa-hat", "christmas-red-gift", "christmas-holly", "christmas-santa"],
+  },
+  {
+    id: "santa-workshop", name: "Santa's Workshop",
+    color: "#fce9e7", accent: "#c94a4a", pattern: "dots",
+    assets: ["christmas-santa", "christmas-lights", "christmas-reindeer", "christmas-green-gift", "christmas-red-candy-cane", "christmas-red-stocking"],
+  },
+  {
+    id: "evergreen-gold", name: "Evergreen & Gold",
+    color: "#e5efe4", accent: "#b58e39", pattern: "stars",
+    assets: ["christmas-classic-wreath", "christmas-gold-bauble", "christmas-classic-tree", "christmas-red-gift", "christmas-holly", "christmas-green-gift"],
+  },
+  {
+    id: "stitch-merry-lights", name: "Stitch Merry Lights",
+    color: "#fff8e9", accent: "#b74048", pattern: "dots",
+    assets: ["christmas-stitch-festive", "christmas-lights", "christmas-classic-tree", "christmas-stitch-festive", "christmas-holly", "christmas-red-gift"],
+  },
+  {
     id: "lavender-christmas", name: "Lavender Christmas",
     color: "#f3eaff", accent: "#b79ad5", pattern: "stars",
     assets: ["christmas-tree", "christmas-snowflake", "christmas-bauble", "christmas-gift", "christmas-snowflake", "christmas-santa-hat"],
