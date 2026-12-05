@@ -32,8 +32,8 @@ test("all 25 layouts completely tile their grids without overlaps or phantom pho
   }
 });
 
-test("every one of the 60 catalogue stickers has a local asset and a source record", () => {
-  assert.equal(stickerCatalog.length, 60);
+test("every catalogue sticker has a local asset and a source record", () => {
+  assert.equal(stickerCatalog.length, 70);
   const sources = JSON.parse(fs.readFileSync(path.join(__dirname, "../public/stickers/sources.json"), "utf8"));
   for (const asset of stickerCatalog) {
     assert.ok(fs.existsSync(path.join(__dirname, "../public", asset.src)), asset.src);

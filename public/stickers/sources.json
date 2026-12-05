@@ -387,5 +387,55 @@
     "path": "/stickers/cute/LICENSE-GRAPHICS.txt",
     "repo": "https://github.com/jdecked/twemoji",
     "group": "cute"
+  },
+  {
+    "path": "/stickers/christmas/bauble.svg",
+    "source": "Original SVG illustration created for Ramon",
+    "license": "Project artwork"
+  },
+  {
+    "path": "/stickers/christmas/candy-cane.svg",
+    "source": "Original SVG illustration created for Ramon",
+    "license": "Project artwork"
+  },
+  {
+    "path": "/stickers/christmas/gift.svg",
+    "source": "Original SVG illustration created for Ramon",
+    "license": "Project artwork"
+  },
+  {
+    "path": "/stickers/christmas/gingerbread.svg",
+    "source": "Original SVG illustration created for Ramon",
+    "license": "Project artwork"
+  },
+  {
+    "path": "/stickers/christmas/santa-hat.svg",
+    "source": "Original SVG illustration created for Ramon",
+    "license": "Project artwork"
+  },
+  {
+    "path": "/stickers/christmas/snowflake.svg",
+    "source": "Original SVG illustration created for Ramon",
+    "license": "Project artwork"
+  },
+  {
+    "path": "/stickers/christmas/snowman.svg",
+    "source": "Original SVG illustration created for Ramon",
+    "license": "Project artwork"
+  },
+  {
+    "path": "/stickers/christmas/stocking.svg",
+    "source": "Original SVG illustration created for Ramon",
+    "license": "Project artwork"
+  },
+  {
+    "path": "/stickers/christmas/tree.svg",
+    "source": "Original SVG illustration created for Ramon",
+    "license": "Project artwork"
+  },
+  {
+    "path": "/stickers/christmas/wreath.svg",
+    "source": "Original SVG illustration created for Ramon",
+    "license": "Project artwork"
   }
 ]

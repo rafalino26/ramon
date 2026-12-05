@@ -1,0 +1,39 @@
+.christmas-ribbon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  padding: 9px 18px;
+  color: #70508c;
+  background: linear-gradient(100deg, #f0e6fb, #fff8ee 55%, #eee7fa);
+  border-bottom: 1px solid #e9ddf3;
+  font-size: 12px;
+  line-height: 1.6;
+}
+.christmas-ribbon > img { flex-shrink: 0; }
+.christmas-ribbon button {
+  flex-shrink: 0;
+  padding: 4px 10px;
+  border: 1px solid #d4bfe8;
+  border-radius: 20px;
+  background: #ffffffaa;
+  font-size: 11px;
+  min-height: 32px;
+}
+.christmas-snow { position: fixed; inset: 0; z-index: 35; pointer-events: none; overflow: hidden; }
+.christmas-snow span {
+  position: absolute;
+  top: -12px;
+  left: var(--left);
+  width: var(--size);
+  height: var(--size);
+  border-radius: 50%;
+  background: #fff;
+  box-shadow: 0 0 2px #b69bd2;
+  opacity: 0.75;
+  animation: christmas-fall var(--duration) var(--delay) linear infinite;
+}
+@keyframes christmas-fall { to { transform: translate(30px, calc(100svh + 24px)); } }
+@media (max-width: 480px) { .christmas-ribbon-detail { display: none; } }
+@media (prefers-reduced-motion: reduce) { .christmas-snow { display: none; } }
+@media print { .christmas-ribbon, .christmas-snow { display: none; } }

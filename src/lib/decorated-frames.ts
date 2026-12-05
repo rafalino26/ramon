@@ -12,6 +12,36 @@ interface DecoratedFrame {
 
 export const decoratedFrames: readonly DecoratedFrame[] = [
   {
+    id: "lavender-christmas", name: "Lavender Christmas",
+    color: "#f3eaff", accent: "#b79ad5", pattern: "stars",
+    assets: ["christmas-tree", "christmas-snowflake", "christmas-bauble", "christmas-gift", "christmas-snowflake", "christmas-santa-hat"],
+  },
+  {
+    id: "snowy-wishes", name: "Snowy Wishes",
+    color: "#f4f5ff", accent: "#b9b9dd", pattern: "dots",
+    assets: ["christmas-snowman", "christmas-snowflake", "christmas-snowflake", "christmas-snowman", "christmas-snowflake", "christmas-tree"],
+  },
+  {
+    id: "gingerbread-hugs", name: "Gingerbread Hugs",
+    color: "#fff2e5", accent: "#c9958c", pattern: "dots",
+    assets: ["christmas-gingerbread", "christmas-candy-cane", "christmas-stocking", "christmas-gingerbread", "christmas-candy-cane", "christmas-gift"],
+  },
+  {
+    id: "merry-little-christmas", name: "Merry Little Christmas",
+    color: "#edf5ef", accent: "#9fb8a2", pattern: "stars",
+    assets: ["christmas-wreath", "christmas-bauble", "christmas-santa-hat", "christmas-tree", "christmas-candy-cane", "christmas-gift"],
+  },
+  {
+    id: "nailong-christmas", name: "Nailong Christmas",
+    color: "#fff4d9", accent: "#c4a6d7", pattern: "stars",
+    assets: ["nailong-semangat", "christmas-snowflake", "christmas-santa-hat", "nailong-berdiri", "christmas-bauble", "christmas-gift"],
+  },
+  {
+    id: "stitch-christmas", name: "Stitch Christmas",
+    color: "#eaf1ff", accent: "#a6b5dc", pattern: "dots",
+    assets: ["stitchblue", "christmas-snowflake", "christmas-tree", "stitchpink", "christmas-bauble", "christmas-gift"],
+  },
+  {
     id: "full-nailong", name: "Full Nailong",
     color: "#fff3c4", accent: "#dfb15b", pattern: "none",
     assets: ["nailong-semangat", "nailong-melet", "nailong-headphone", "nailong-berdiri", "nailong-jungkir", "nailong-bajak-laut"],

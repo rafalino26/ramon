@@ -4,7 +4,13 @@ Photobooth berbasis browser dengan Next.js 15, React 19, TypeScript, dan Tailwin
 
 UI lavender dengan layout yang menyesuaikan perangkat: kamera portrait di HP, area kerja berdampingan di tablet/desktop, serta kontrol warna native. Rincian ada di [catatan desain UI](docs/UI-REDESIGN.md).
 
-Editor menyediakan 25 layout, 8 gaya bingkai, 24 pilihan warna dan warna bebas, 7 pilihan pola termasuk polos, 12 filter dengan penyesuaian foto, caption, serta 60 stiker lokal (Nailong, Stitch/Angel, dan Twemoji). Stiker bisa digeser, diputar, dibalik, diubah ukurannya, diduplikasi, diatur urutan layer-nya, atau diunggah sendiri. Lihat [catatan kustomisasi](docs/CUSTOMIZATION.md); kredit tersedia di halaman `/sticker-credits`.
+Editor menyediakan 25 layout, 8 gaya bingkai, 24 pilihan warna dan warna bebas, 7 pilihan pola termasuk polos, 12 filter dengan penyesuaian foto, caption, serta 70 stiker lokal (Nailong, Stitch/Angel, Twemoji, dan ilustrasi Natal). Stiker bisa digeser, diputar, dibalik, diubah ukurannya, diduplikasi, diatur urutan layer-nya, atau diunggah sendiri. Lihat [catatan kustomisasi](docs/CUSTOMIZATION.md); kredit tersedia di halaman `/sticker-credits`.
+
+## Nuansa Natal
+
+Banner dan salju aktif dari 1 Desember 2026 sampai 5 Januari 2027, berdasarkan waktu Jakarta. Untuk mematikannya lebih awal, ubah `christmasSeason.enabled` menjadi `false` di `src/lib/seasonal.ts`, lalu deploy. Jadwal diperiksa di browser, sehingga berakhir otomatis tanpa build baru. Salju bisa dimatikan pengguna, mengikuti reduced motion, dan tidak tampil di area kamera/editor.
+
+Enam frame Natal dan sepuluh stiker SVG tersedia di editor biasa maupun Together, memakai alur sinkronisasi dan ekspor yang sama. Koleksi ini tetap tersedia setelah dekorasi situs berakhir agar draft dan room lama tetap bisa dibuka dan diedit.
 
 ## Menjalankan
 
@@ -43,7 +49,7 @@ Browser test menjalankan build produksi di `http://127.0.0.1:3100`. Jangan menja
 ## Pengelolaan foto dan ekspor
 
 - Foto diproses di browser; kode aplikasi tidak mengunggahnya ke server.
-- Satu sesi React menyimpan layout, foto, dan seluruh desain dengan undo/redo hingga 30 langkah. Pindah tab mempertahankan pengaturan; mengganti layout mengosongkan foto dan mempertahankan desain. Refresh atau meninggalkan halaman mengakhiri sesi.
+- Satu sesi React menyimpan layout, foto, dan seluruh desain dengan undo/redo hingga 30 langkah. Pindah tab mempertahankan pengaturan; mengganti layout mengosongkan foto dan mempertahankan desain. Mode biasa menyimpan draft terbaru ke IndexedDB pada browser yang sama; draft dapat dilanjutkan setelah refresh. Riwayat undo/redo tidak ikut dipulihkan.
 - Foto dinormalisasi ke JPEG kualitas 0.92, sisi terpanjang maksimal 1920 piksel. Foto besar tidak disimpan sebagai base64 di `localStorage`.
 - HEIC dicoba melalui decoder native terlebih dahulu; `heic2any` dimuat hanya sebagai fallback.
 - Ekspor mengikuti ukuran/crop preview dan dibatasi 4 juta piksel dengan sisi maksimal 4096. PNG/JPG disiapkan sebelum tombol simpan aktif, sehingga native Share dapat dipanggil langsung dari klik.

@@ -2,7 +2,7 @@ export interface StickerAsset {
   id: string;
   name: string;
   src: string;
-  category: "Nailong" | "Stitch" | "Cute";
+  category: "Nailong" | "Stitch" | "Cute" | "Christmas";
 }
 const nailongNames = [
   "bajak-laut",
@@ -60,6 +60,12 @@ const cuteNames = [
   "mushroom",
 ];
 export const stickerCatalog: readonly StickerAsset[] = [
+  ...["tree", "snowman", "santa-hat", "gift", "candy-cane", "gingerbread", "bauble", "snowflake", "wreath", "stocking"].map(name => ({
+    id: `christmas-${name}`,
+    name: `Christmas ${name.replaceAll("-", " ")}`,
+    src: `/stickers/christmas/${name}.svg`,
+    category: "Christmas" as const,
+  })),
   ...nailongNames.map((name) => ({
     id: `nailong-${name}`,
     name: `Nailong ${name.replaceAll("-", " ")}`,

@@ -3,6 +3,7 @@ import localFont from "next/font/local";
 import "./globals.css";
 import Navbar from "./components/navbar";
 import Footer from "./components/footer";
+import ChristmasAtmosphere from "./components/ChristmasAtmosphere";
 
 const geistSans = localFont({
   src: "./fonts/Geist-Latin.woff2",
@@ -49,6 +50,7 @@ export default function RootLayout({
           Skip to content
         </a>
         <Navbar />
+        <ChristmasAtmosphere />
         <main id="main-content">{children}</main>
         <Footer />
       </body>

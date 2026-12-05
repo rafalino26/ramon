@@ -12,6 +12,10 @@ export default function StickerCredits() {
       <h1>Sticker credits.</h1>
       <p>A thank-you to the collections behind our little finishing touches.</p>
       <section>
+        <h2>Christmas little extras</h2>
+        <p>10 original SVG illustrations created for Ramon: trees, snowmen, gifts, candy canes, and other festive finishing touches.</p>
+      </section>
+      <section>
         <h2>Nailong</h2>
         <p>
           25 existing character stickers from{" "}

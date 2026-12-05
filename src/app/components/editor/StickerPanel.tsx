@@ -186,7 +186,7 @@ export default function StickerPanel({
         </span>
       </div>
       <div className="sticker-categories">
-        {["All", "Nailong", "Stitch", "Cute"].map((name) => (
+        {["All", "Christmas", "Nailong", "Stitch", "Cute"].map((name) => (
           <button
             type="button"
             key={name}
